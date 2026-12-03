@@ -11,7 +11,7 @@
   const syncResume = () => {
     const en = window.I18N?.lang === "en";
     $$("[data-resume]").forEach((a) => {
-      a.href = en ? "assets/resume-yanrui-li-en.pdf" : "assets/resume-yanrui-li.pdf";
+      a.href = en ? "assets/resume-yanrui-li-en.pdf" : "assets/resume-yanrui-li.pdf?v=20";
       a.download = en ? "Yanrui_Li_Resume_EN.pdf" : "李沿睿-简历.pdf";
     });
   };
