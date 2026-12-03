@@ -708,6 +708,21 @@ html[data-lang="en"] .nav__lang [data-l="en"] { background: var(--ink); color: #
   font-size: 0.62rem;
 }
 
+/* --- visual: terminal --- */
+.v-term {
+  position: relative;
+  width: min(100%, 440px);
+  border-radius: 14px;
+  background: #1f1a2e;
+  box-shadow: var(--shadow-lift);
+  rotate: 2deg;
+}
+.v-term .v-browser__bar { background: #2b2540; border-bottom-color: rgba(255,255,255,.08); }
+.v-term .v-browser__bar span { background: rgba(255,255,255,.08); color: #b9b0d8; }
+.v-term__body { padding: 20px 22px 24px; display: grid; gap: 9px; font-size: 0.74rem; color: #e8e3fb; text-transform: none; letter-spacing: 0; }
+.v-term__body span { color: #b9a7ff; margin-right: 6px; }
+.v-term__body .is-ok { color: #a8e6a1; }
+
 /* --- visual 4: map --- */
 .v-map { position: relative; width: min(100%, 440px); aspect-ratio: 1.1; }
 .v-map__grid {
